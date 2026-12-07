@@ -9887,6 +9887,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 4
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -9997,6 +10003,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 4
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -21409,6 +21421,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 70
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "EQUAL",
@@ -21439,6 +21457,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 70
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "EQUAL",
@@ -42264,6 +42288,16 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 93
+        },
+        {
+          "skill": "MINING",
+          "level": 78
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -42286,6 +42320,16 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 93
+        },
+        {
+          "skill": "MINING",
+          "level": 78
+        }
+      ],
       "questRequirements": [
         {
           "quest": "SINS_OF_THE_FATHER",
@@ -42888,6 +42932,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 63
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -42918,6 +42968,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 63
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -42948,6 +43004,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 63
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -42978,6 +43040,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 63
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -43008,6 +43076,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 63
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -43038,6 +43112,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 63
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -44740,6 +44820,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 58
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -44762,6 +44848,12 @@
       "plane": 3
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 58
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -47140,6 +47232,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "PRAYER",
+          "level": 31
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -47162,6 +47260,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "PRAYER",
+          "level": 31
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -47184,6 +47288,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "PRAYER",
+          "level": 31
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -47206,6 +47316,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "PRAYER",
+          "level": 31
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -47228,6 +47344,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "PRAYER",
+          "level": 31
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -47250,6 +47372,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "PRAYER",
+          "level": 31
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -47272,6 +47400,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "PRAYER",
+          "level": 31
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -47294,6 +47428,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "PRAYER",
+          "level": 31
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -72830,6 +72970,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 25
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -72852,6 +72998,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 25
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -89152,6 +89304,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -89184,6 +89342,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -89216,6 +89380,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -89248,6 +89418,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -90266,6 +90442,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -90298,6 +90480,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -94246,6 +94434,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "FISHING",
+          "level": 68
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -94268,6 +94462,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "FISHING",
+          "level": 68
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -96116,6 +96316,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "FIREMAKING",
+          "level": 50
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -97204,6 +97410,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -97226,6 +97438,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -97248,6 +97466,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -97278,6 +97502,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -97308,6 +97538,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -97330,6 +97566,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -97484,6 +97726,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -97514,6 +97762,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -97544,6 +97798,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -97574,6 +97834,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -97626,6 +97892,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -97656,6 +97928,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98172,6 +98450,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98202,6 +98486,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98232,6 +98522,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98262,6 +98558,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98292,6 +98594,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98322,6 +98630,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98440,6 +98754,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98470,6 +98790,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98500,6 +98826,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98530,6 +98862,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98560,6 +98898,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98590,6 +98934,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98664,6 +99014,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -98686,6 +99042,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -98708,6 +99070,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98738,6 +99106,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98768,6 +99142,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98798,6 +99178,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98828,6 +99214,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98858,6 +99250,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98888,6 +99286,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -98940,6 +99344,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -99014,6 +99424,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -99044,6 +99460,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -99074,6 +99496,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -99104,6 +99532,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -99134,6 +99568,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -99164,6 +99604,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100056,6 +100502,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "CRAFTING",
+          "level": 40
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -100432,6 +100884,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -100454,6 +100912,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -100564,6 +101028,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100594,6 +101064,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100624,6 +101100,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100654,6 +101136,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100684,6 +101172,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100714,6 +101208,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100788,6 +101288,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100818,6 +101324,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100848,6 +101360,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100878,6 +101396,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100908,6 +101432,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100938,6 +101468,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100968,6 +101504,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -100998,6 +101540,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "GREATER_THAN_EQUAL",
@@ -101028,6 +101576,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -101050,6 +101604,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -103489,7 +104049,7 @@
       "skillRequirements": [
         {
           "skill": "AGILITY",
-          "level": 35
+          "level": 37
         }
       ],
       "questRequirements": [
@@ -103525,7 +104085,7 @@
       "skillRequirements": [
         {
           "skill": "AGILITY",
-          "level": 35
+          "level": 37
         }
       ],
       "questRequirements": [
@@ -106408,6 +106968,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "WOODCUTTING",
+          "level": 34
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -106446,6 +107012,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "WOODCUTTING",
+          "level": 34
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -106484,6 +107056,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "WOODCUTTING",
+          "level": 34
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -106522,6 +107100,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "WOODCUTTING",
+          "level": 34
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -106691,6 +107275,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "WOODCUTTING",
+          "level": 22
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -106751,6 +107341,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "WOODCUTTING",
+          "level": 22
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -106833,6 +107429,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "WOODCUTTING",
+          "level": 10
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -106878,6 +107480,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "WOODCUTTING",
+          "level": 10
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
@@ -117044,6 +117652,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 35
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -117067,6 +117681,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 35
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -119118,6 +119738,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 18
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -119141,6 +119767,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 18
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -119164,6 +119796,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 18
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -119187,6 +119825,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 18
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -119371,6 +120015,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "FARMING",
+          "level": 45
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -119394,6 +120044,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "FARMING",
+          "level": 45
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -124605,6 +125261,12 @@
       "y": 2979
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -124627,6 +125289,12 @@
       "y": 2979
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -127752,6 +128420,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 43
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -127774,6 +128448,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 76
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -127796,6 +128476,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 76
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -128272,6 +128958,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 64
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -128294,6 +128986,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 64
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -128622,6 +129320,12 @@
       "y": 3958,
       "plane": 0 },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "THIEVING",
+          "level": 23
+        }
+      ],
       "miscRequirements": {
         "member": true
       },
@@ -128653,6 +129357,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "THIEVING",
+          "level": 23
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -130054,6 +130764,20 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 23
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 28
+        },
+        {
+          "skill": "RANGED",
+          "level": 24
+        }
+      ],
       "varRequirements": [
         {
           "comparison": "EQUAL",
@@ -130773,6 +131497,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -130813,6 +131543,12 @@
       "plane": 1
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -130941,6 +131677,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -130963,6 +131705,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -130985,6 +131733,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131007,6 +131761,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131047,6 +131807,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131069,6 +131835,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131091,6 +131863,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131113,6 +131891,12 @@
       "plane": 3
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131135,6 +131919,12 @@
       "plane": 3
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131157,6 +131947,12 @@
       "plane": 3
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131179,6 +131975,12 @@
       "plane": 3
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131201,6 +132003,12 @@
       "plane": 3
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131223,6 +132031,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131245,6 +132059,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131267,6 +132087,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131307,6 +132133,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131329,6 +132161,12 @@
       "plane": 2
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131351,6 +132189,12 @@
       "plane": 3
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131391,6 +132235,12 @@
       "plane": 3
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131413,6 +132263,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -131958,6 +132814,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "COOKING",
+          "level": 32
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
