@@ -127774,6 +127774,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 76
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
@@ -127796,6 +127802,12 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 76
+        }
+      ],
       "miscRequirements": {
         "member": true
       }
