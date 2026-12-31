@@ -42322,19 +42322,17 @@
       "plane": 0
     },
     "requirements": {
-      "skillRequirements": [
-        {
-          "skill": "AGILITY",
-          "level": 93
-        },
-        {
-          "skill": "MINING",
-          "level": 78
-        }
-      ],
       "miscRequirements": {
-        "member": false
-      }
+        "member": true
+      },
+      "questRequirements": [
+        {
+          "quest": "SINS_OF_THE_FATHER",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ]
     },
     "type": "OBJECT",
     "data": {
@@ -42354,16 +42352,6 @@
       "plane": 0
     },
     "requirements": {
-      "skillRequirements": [
-        {
-          "skill": "AGILITY",
-          "level": 93
-        },
-        {
-          "skill": "MINING",
-          "level": 78
-        }
-      ],
       "questRequirements": [
         {
           "quest": "SINS_OF_THE_FATHER",
@@ -42373,7 +42361,7 @@
         }
       ],
       "miscRequirements": {
-        "member": false
+        "member": true
       }
     },
     "type": "OBJECT",
@@ -144257,5 +144245,261 @@
       "name": "Sandicrahb",
       "action": "Travel"
     }
+  },
+  {
+    "source": {
+      "x": 3500,
+      "y": 9804,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3536,
+      "y": 9768,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 93
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 13719,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43759,
+      "name": "Cave",
+      "action": "Enter"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 3536,
+      "y": 9768,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3500,
+      "y": 9804,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 93
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 13719,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43840,
+      "name": "Cave",
+      "action": "Enter"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 3539,
+      "y": 9772,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3543,
+      "y": 9772,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 93
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43762,
+      "name": "Cave",
+      "action": "Enter"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 3543,
+      "y": 9772,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3539,
+      "y": 9772,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 93
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43763,
+      "name": "Cave",
+      "action": "Enter"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 3555,
+      "y": 9783,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3555,
+      "y": 9788,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 74
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43757,
+      "name": "Cave",
+      "action": "Enter"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 3555,
+      "y": 9788,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3555,
+      "y": 9783,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 74
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43758,
+      "name": "Cave",
+      "action": "Enter"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 3560,
+      "y": 9809,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3560,
+      "y": 9814,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 74
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43756,
+      "name": "Cave",
+      "action": "Enter"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 3560,
+      "y": 9814,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3560,
+      "y": 9809,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 74
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43755,
+      "name": "Cave",
+      "action": "Enter"
+    },
+    "maxAttemptDistance": 1
   }
 ]
