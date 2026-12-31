@@ -144019,5 +144019,140 @@
       "name": "Ladder",
       "action": "Climb-down"
     }
+  },
+  {
+    "source": {
+      "x": 3282,
+      "y": 3037,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3279,
+      "y": 3037,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 18871,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 3279,
+      "y": 3037,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3277,
+      "y": 3037,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 18923,
+      "name": "Cliff",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 3274,
+      "y": 3039,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3269,
+      "y": 3039,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 18924,
+      "name": "Cliff",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 3287,
+      "y": 3034,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3288,
+      "y": 3034,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            1840
+          ],
+          "amount": 1,
+          "location": "INVENTORY",
+          "reduction": "OR"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 2689,
+      "name": "Prison door",
+      "action": "Open"
+    }
+  },
+  {
+    "source": {
+      "x": 3288,
+      "y": 3034,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3287,
+      "y": 3034,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            1840
+          ],
+          "amount": 1,
+          "location": "INVENTORY",
+          "reduction": "OR"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 2689,
+      "name": "Prison door",
+      "action": "Open"
+    }
   }
 ]
