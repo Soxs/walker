@@ -106989,10 +106989,31 @@
             1361,
             1355,
             1357,
-            1359
+            1359,
+            6739,
+            13241,
+            13242,
+            20011,
+            23673,
+            23675,
+            25110,
+            25066,
+            25371,
+            30347,
+            30348,
+            28196,
+            28199,
+            28202,
+            28205,
+            28208,
+            28211,
+            28214,
+            28217,
+            28220,
+            28226
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EITHER",
           "reduction": "OR"
         }
       ],
@@ -107018,28 +107039,6 @@
       "plane": 0
     },
     "requirements": {
-      "skillRequirements": [
-        {
-          "skill": "WOODCUTTING",
-          "level": 34
-        }
-      ],
-      "itemRequirements": [
-        {
-          "ids": [
-            1351,
-            1349,
-            1353,
-            1361,
-            1355,
-            1357,
-            1359
-          ],
-          "amount": 1,
-          "location": "INVENTORY",
-          "reduction": "OR"
-        }
-      ],
       "miscRequirements": {
         "member": false
       }
@@ -107077,10 +107076,31 @@
             1361,
             1355,
             1357,
-            1359
+            1359,
+            6739,
+            13241,
+            13242,
+            20011,
+            23673,
+            23675,
+            25110,
+            25066,
+            25371,
+            30347,
+            30348,
+            28196,
+            28199,
+            28202,
+            28205,
+            28208,
+            28211,
+            28214,
+            28217,
+            28220,
+            28226
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EITHER",
           "reduction": "OR"
         }
       ],
@@ -107106,28 +107126,6 @@
       "plane": 0
     },
     "requirements": {
-      "skillRequirements": [
-        {
-          "skill": "WOODCUTTING",
-          "level": 34
-        }
-      ],
-      "itemRequirements": [
-        {
-          "ids": [
-            1351,
-            1349,
-            1353,
-            1361,
-            1355,
-            1357,
-            1359
-          ],
-          "amount": 1,
-          "location": "INVENTORY",
-          "reduction": "OR"
-        }
-      ],
       "miscRequirements": {
         "member": false
       }
@@ -107296,10 +107294,31 @@
             1361,
             1355,
             1357,
-            1359
+            1359,
+            6739,
+            13241,
+            13242,
+            20011,
+            23673,
+            23675,
+            25110,
+            25066,
+            25371,
+            30347,
+            30348,
+            28196,
+            28199,
+            28202,
+            28205,
+            28208,
+            28211,
+            28214,
+            28217,
+            28220,
+            28226
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EITHER",
           "reduction": "OR"
         }
       ],
@@ -107347,28 +107366,6 @@
       "plane": 0
     },
     "requirements": {
-      "skillRequirements": [
-        {
-          "skill": "WOODCUTTING",
-          "level": 22
-        }
-      ],
-      "itemRequirements": [
-        {
-          "ids": [
-            1351,
-            1349,
-            1353,
-            1361,
-            1355,
-            1357,
-            1359
-          ],
-          "amount": 1,
-          "location": "INVENTORY",
-          "reduction": "OR"
-        }
-      ],
       "miscRequirements": {
         "member": false
       }
@@ -107435,12 +107432,6 @@
       "plane": 0
     },
     "requirements": {
-      "skillRequirements": [
-        {
-          "skill": "WOODCUTTING",
-          "level": 10
-        }
-      ],
       "miscRequirements": {
         "member": false
       }
@@ -107501,10 +107492,31 @@
             1361,
             1355,
             1357,
-            1359
+            1359,
+            6739,
+            13241,
+            13242,
+            20011,
+            23673,
+            23675,
+            25110,
+            25066,
+            25371,
+            30347,
+            30348,
+            28196,
+            28199,
+            28202,
+            28205,
+            28208,
+            28211,
+            28214,
+            28217,
+            28220,
+            28226
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EITHER",
           "reduction": "OR"
         }
       ],
@@ -119980,6 +119992,20 @@
       "plane": 0
     },
     "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "GREATER_THAN",
+          "type": "VARBIT",
+          "var": 6027,
+          "value": 6
+        },
+        {
+          "comparison": "LESS_THAN",
+          "type": "VARBIT",
+          "var": 6027,
+          "value": 11
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -120003,6 +120029,14 @@
       "plane": 0
     },
     "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "GREATER_THAN",
+          "type": "VARBIT",
+          "var": 6027,
+          "value": 6
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -120026,6 +120060,14 @@
       "plane": 0
     },
     "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "GREATER_THAN",
+          "type": "VARBIT",
+          "var": 6027,
+          "value": 6
+        }
+      ],
       "miscRequirements": {
         "member": false
       }
@@ -142400,6 +142442,382 @@
       "id": 11728,
       "name": "Door",
       "action": "Open"
+    }
+  },
+  {
+    "source": {
+      "x": 2483,
+      "y": 2889,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1971,
+      "y": 9035,
+      "plane": 1
+    },
+    "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 6076,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31766,
+      "name": "Cave",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 2484,
+      "y": 2889,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1971,
+      "y": 9035,
+      "plane": 1
+    },
+    "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 6076,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31766,
+      "name": "Cave",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 1971,
+      "y": 9035,
+      "plane": 1
+    },
+    "destination": {
+      "x": 2483,
+      "y": 2889,
+      "plane": 0
+    },
+    "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 6076,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31806,
+      "name": "Cave",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 2683,
+      "y": 9568,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2683,
+      "y": 9570,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "WOODCUTTING",
+          "level": 27
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            1351,
+            1349,
+            1353,
+            1361,
+            1355,
+            1357,
+            1359,
+            6739,
+            13241,
+            13242,
+            20011,
+            23673,
+            23675,
+            25110,
+            25066,
+            25371,
+            30347,
+            30348,
+            28196,
+            28199,
+            28202,
+            28205,
+            28208,
+            28211,
+            28214,
+            28217,
+            28220,
+            28226
+          ],
+          "amount": 1,
+          "location": "EITHER",
+          "reduction": "OR"
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 21732,
+      "action": "Chop-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2683,
+      "y": 9570,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2683,
+      "y": 9568,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 21732,
+      "action": "Chop-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2690,
+      "y": 9547,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2682,
+      "y": 9548,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 19040,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2695,
+      "y": 9533,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2697,
+      "y": 9525,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 19040,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2620,
+      "y": 9496,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2620,
+      "y": 9566,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 15656,
+      "name": "Staircase",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2621,
+      "y": 9496,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2620,
+      "y": 9566,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 15656,
+      "name": "Staircase",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2620,
+      "y": 9565,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2621,
+      "y": 9496,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 15657,
+      "name": "Staircase",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 2621,
+      "y": 9565,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2621,
+      "y": 9496,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 15657,
+      "name": "Staircase",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 1687,
+      "y": 9801,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1689,
+      "y": 9801,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 18
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31679,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1689,
+      "y": 9801,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1687,
+      "y": 9801,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 18
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31679,
+      "name": "Rock",
+      "action": "Climb"
     }
   }
 ]
