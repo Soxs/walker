@@ -108346,6 +108346,23 @@
       "plane": 0
     },
     "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            2890,
+            9731,
+            11283,
+            11284,
+            22002,
+            22003,
+            21633,
+            21634
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        }
+      ],
       "skillRequirements": [
         {
           "skill": "AGILITY",
