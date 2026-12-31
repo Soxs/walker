@@ -143973,5 +143973,51 @@
       "name": "Bridge",
       "action": "Cross"
     }
+  },
+  {
+    "source": {
+      "x": 3290,
+      "y": 3035,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3290,
+      "y": 3035,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 18903,
+      "name": "Ladder",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 3290,
+      "y": 3035,
+      "plane": 1
+    },
+    "destination": {
+      "x": 3290,
+      "y": 3035,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 18904,
+      "name": "Ladder",
+      "action": "Climb-down"
+    }
   }
 ]
