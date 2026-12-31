@@ -140508,7 +140508,7 @@
             21634
           ],
           "amount": 1,
-          "location": "EITHER",
+          "location": "EQUIPMENT",
           "reduction": "OR"
         }
       ],
@@ -140554,7 +140554,7 @@
             21634
           ],
           "amount": 1,
-          "location": "EITHER",
+          "location": "EQUIPMENT",
           "reduction": "OR"
         }
       ],
@@ -140600,7 +140600,7 @@
             21634
           ],
           "amount": 1,
-          "location": "EITHER",
+          "location": "EQUIPMENT",
           "reduction": "OR"
         }
       ],
