@@ -143559,5 +143559,241 @@
       "action": "Swim-to"
     },
     "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 2925,
+      "y": 2951,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2925,
+      "y": 2947,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23645,
+      "name": "Stepping stones",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2925,
+      "y": 2947,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2925,
+      "y": 2951,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23647,
+      "name": "Stepping stones",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 1301,
+      "y": 9398,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1306,
+      "y": 9398,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 46
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56718,
+      "name": "Log balance",
+      "action": "Walk-across"
+    }
+  },
+  {
+    "source": {
+      "x": 1306,
+      "y": 9398,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1301,
+      "y": 9398,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 46
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56718,
+      "name": "Log balance",
+      "action": "Walk-across"
+    }
+  },
+  {
+    "source": {
+      "x": 1313,
+      "y": 9378,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1317,
+      "y": 9378,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 46
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56717,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 1317,
+      "y": 9378,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1313,
+      "y": 9378,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 46
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56717,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 1305,
+      "y": 3036,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1311,
+      "y": 9346,
+      "plane": 2
+    },
+    "requirements": {
+      "questRequirements": [
+        {
+          "quest": "THE_FINAL_DAWN",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56636,
+      "name": "Passageway",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 1311,
+      "y": 9346,
+      "plane": 2
+    },
+    "destination": {
+      "x": 1305,
+      "y": 3036,
+      "plane": 0
+    },
+    "requirements": {
+      "questRequirements": [
+        {
+          "quest": "THE_FINAL_DAWN",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56637,
+      "name": "Passageway",
+      "action": "Exit"
+    }
   }
 ]
