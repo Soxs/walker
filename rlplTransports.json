@@ -128252,7 +128252,7 @@
         }
       ]
     },
-    "type": "NPC",
+    "type": "OBJECT",
     "data": {
       "id": 56991,
       "action": "Walk-across"
@@ -137354,6 +137354,4489 @@
       "id": 27852,
       "name": "Stairs",
       "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1311,
+      "y": 3105,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1311,
+      "y": 9430,
+      "plane": 2
+    },
+    "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 16694,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56650,
+      "name": "Lift Platform",
+      "action": "Use"
+    }
+  },
+  {
+    "source": {
+      "x": 1311,
+      "y": 9430,
+      "plane": 2
+    },
+    "destination": {
+      "x": 1311,
+      "y": 3102,
+      "plane": 0
+    },
+    "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 16694,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56647,
+      "name": "Lift Platform",
+      "action": "Use"
+    }
+  },
+  {
+    "source": {
+      "x": 2530,
+      "y": 2205,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2564,
+      "y": 8630,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62219,
+      "name": "Cave",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 2564,
+      "y": 8630,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2530,
+      "y": 2205,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62220,
+      "name": "Cave",
+      "action": "Exit"
+    }
+  },
+  {
+    "source": {
+      "x": 2554,
+      "y": 2209,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2550,
+      "y": 2209,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 54
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 15720,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62267,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2550,
+      "y": 2209,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2554,
+      "y": 2209,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 54
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 15720,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62265,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2573,
+      "y": 8649,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2573,
+      "y": 8655,
+      "plane": 0
+    },
+    "requirements": {
+      "questRequirements": [
+        {
+          "quest": "FALLEN_FROM_GRACE",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "NPC",
+    "data": {
+      "id": 16322,
+      "action": "Investigate"
+    }
+  },
+  {
+    "source": {
+      "x": 2573,
+      "y": 8655,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2573,
+      "y": 8649,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62257,
+      "name": "Crevice",
+      "action": "Squeeze-through"
+    }
+  },
+  {
+    "source": {
+      "x": 2575,
+      "y": 8657,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2540,
+      "y": 2214,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62255,
+      "name": "Staircase",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 2540,
+      "y": 2214,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2575,
+      "y": 8657,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62254,
+      "name": "Staircase",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 1314,
+      "y": 9420,
+      "plane": 2
+    },
+    "destination": {
+      "x": 1315,
+      "y": 9419,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56712,
+      "name": "Rope",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1315,
+      "y": 9419,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1314,
+      "y": 9420,
+      "plane": 2
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56711,
+      "name": "Rope",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1309,
+      "y": 9420,
+      "plane": 2
+    },
+    "destination": {
+      "x": 1307,
+      "y": 9420,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56714,
+      "name": "Rope",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1307,
+      "y": 9420,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1309,
+      "y": 9420,
+      "plane": 2
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56713,
+      "name": "Rope",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1302,
+      "y": 9410,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1305,
+      "y": 9410,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56716,
+      "name": "Rope",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1305,
+      "y": 9410,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1302,
+      "y": 9410,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56715,
+      "name": "Rope",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1283,
+      "y": 3138,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1283,
+      "y": 3147,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 40
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 57593,
+      "name": "Log balance",
+      "action": "Walk-across"
+    }
+  },
+  {
+    "source": {
+      "x": 1283,
+      "y": 3147,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1283,
+      "y": 3138,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 40
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 57593,
+      "name": "Log balance",
+      "action": "Walk-across"
+    }
+  },
+  {
+    "source": {
+      "x": 1289,
+      "y": 3136,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1245,
+      "y": 9527,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 57591,
+      "name": "Cave",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 1245,
+      "y": 9527,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1289,
+      "y": 3136,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 57592,
+      "name": "Cave",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 3204,
+      "y": 9572,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3208,
+      "y": 9572,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 5948,
+      "name": "Stepping stone",
+      "action": "Jump-across"
+    }
+  },
+  {
+    "source": {
+      "x": 3208,
+      "y": 9572,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3204,
+      "y": 9572,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 5948,
+      "name": "Stepping stone",
+      "action": "Jump-across"
+    }
+  },
+  {
+    "source": {
+      "x": 1686,
+      "y": 9755,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1688,
+      "y": 9755,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31698,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2561,
+      "y": 3108,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2561,
+      "y": 3111,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 5
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23543,
+      "name": "Climbing rocks",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 1981,
+      "y": 8994,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1981,
+      "y": 8998,
+      "plane": 1
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 6076,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31809,
+      "name": "Pillar",
+      "action": "Jump-to"
+    }
+  },
+  {
+    "source": {
+      "x": 1981,
+      "y": 8999,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1981,
+      "y": 8994,
+      "plane": 1
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 6076,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31809,
+      "name": "Pillar",
+      "action": "Jump-to"
+    }
+  },
+  {
+    "source": {
+      "x": 1981,
+      "y": 8998,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1981,
+      "y": 8994,
+      "plane": 1
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 15
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 6076,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31809,
+      "name": "Pillar",
+      "action": "Jump-to"
+    }
+  },
+  {
+    "source": {
+      "x": 2548,
+      "y": 3119,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2548,
+      "y": 3117,
+      "plane": 1
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 18
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 20056,
+      "name": "Trellis",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 1613,
+      "y": 10070,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1609,
+      "y": 10061,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 28
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 28893,
+      "name": "Stone",
+      "action": "Jump-to"
+    }
+  },
+  {
+    "source": {
+      "x": 1609,
+      "y": 10061,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1613,
+      "y": 10070,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 28
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 28893,
+      "name": "Stone",
+      "action": "Jump-to"
+    }
+  },
+  {
+    "source": {
+      "x": 1315,
+      "y": 10214,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1346,
+      "y": 10232,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            23037,
+            22951,
+            21643
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        }
+      ],
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 88
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 34655,
+      "name": "Mysterious pipe",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 1315,
+      "y": 10214,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1346,
+      "y": 10232,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 88
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 7928,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 34655,
+      "name": "Mysterious pipe",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 1316,
+      "y": 10213,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1346,
+      "y": 10232,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            23037,
+            22951,
+            21643
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        }
+      ],
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 88
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 34655,
+      "name": "Mysterious pipe",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 1316,
+      "y": 10213,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1346,
+      "y": 10232,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 88
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 7928,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 34655,
+      "name": "Mysterious pipe",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 1346,
+      "y": 10232,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1315,
+      "y": 10214,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 88
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 34655,
+      "name": "Mysterious pipe",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 1345,
+      "y": 10231,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1315,
+      "y": 10214,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 88
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 34655,
+      "name": "Mysterious pipe",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 2485,
+      "y": 2898,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2489,
+      "y": 2898,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARP",
+          "var": 176,
+          "value": 10
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31759,
+      "name": "Rocks",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2489,
+      "y": 2898,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2485,
+      "y": 2898,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 30
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARP",
+          "var": 176,
+          "value": 10
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31758,
+      "name": "Rocks",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 3149,
+      "y": 3363,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3150,
+      "y": 3363,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 31
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16533,
+      "name": "Stepping stone",
+      "action": "Jump-onto"
+    }
+  },
+  {
+    "source": {
+      "x": 3154,
+      "y": 3363,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3153,
+      "y": 3363,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 31
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16533,
+      "name": "Stepping stone",
+      "action": "Jump-onto"
+    }
+  },
+  {
+    "source": {
+      "x": 3150,
+      "y": 3363,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3151,
+      "y": 3363,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 31
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16533,
+      "name": "Stepping stone",
+      "action": "Jump-onto"
+    }
+  },
+  {
+    "source": {
+      "x": 3151,
+      "y": 3363,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3152,
+      "y": 3363,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 31
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16533,
+      "name": "Stepping stone",
+      "action": "Jump-onto"
+    }
+  },
+  {
+    "source": {
+      "x": 3152,
+      "y": 3363,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3153,
+      "y": 3363,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 31
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16533,
+      "name": "Stepping stone",
+      "action": "Jump-onto"
+    }
+  },
+  {
+    "source": {
+      "x": 3153,
+      "y": 3363,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3152,
+      "y": 3363,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 31
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16533,
+      "name": "Stepping stone",
+      "action": "Jump-onto"
+    }
+  },
+  {
+    "source": {
+      "x": 3152,
+      "y": 3363,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3151,
+      "y": 3363,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 31
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16533,
+      "name": "Stepping stone",
+      "action": "Jump-onto"
+    }
+  },
+  {
+    "source": {
+      "x": 3151,
+      "y": 3363,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3150,
+      "y": 3363,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 31
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16533,
+      "name": "Stepping stone",
+      "action": "Jump-onto"
+    }
+  },
+  {
+    "source": {
+      "x": 2863,
+      "y": 2971,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2863,
+      "y": 2976,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 32
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16466,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2863,
+      "y": 2976,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2863,
+      "y": 2971,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 32
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 16466,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3228,
+      "y": 3470,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3228,
+      "y": 3471,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 35
+        }
+      ],
+      "questRequirements": [
+        {
+          "quest": "GARDEN_OF_TRANQUILLITY",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 2149,
+      "name": "Trellis",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1614,
+      "y": 3570,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1610,
+      "y": 3570,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 40
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 29729,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 1610,
+      "y": 3570,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1614,
+      "y": 3570,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 40
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 29729,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 1603,
+      "y": 3571,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1607,
+      "y": 3571,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 40
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 29730,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 1607,
+      "y": 3571,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1603,
+      "y": 3571,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 40
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 29730,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 1591,
+      "y": 3258,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1586,
+      "y": 3262,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56983,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1590,
+      "y": 3257,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1586,
+      "y": 3262,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56983,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1587,
+      "y": 3262,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1591,
+      "y": 3257,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56983,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1586,
+      "y": 3261,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1591,
+      "y": 3257,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 45
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56983,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 3046,
+      "y": 10326,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3048,
+      "y": 10336,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 46
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 4467,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 19043,
+      "name": "Crevice",
+      "action": "Use"
+    }
+  },
+  {
+    "source": {
+      "x": 1343,
+      "y": 2917,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1338,
+      "y": 2917,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 54
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 54775,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1338,
+      "y": 2917,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1343,
+      "y": 2917,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 54
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 54776,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2682,
+      "y": 9548,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2690,
+      "y": 9547,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 19040,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2697,
+      "y": 9525,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2695,
+      "y": 9533,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 56
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 19040,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2598,
+      "y": 9489,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2598,
+      "y": 9494,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 57
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23567,
+      "name": "Monkeybars",
+      "action": "Swing across"
+    }
+  },
+  {
+    "source": {
+      "x": 2598,
+      "y": 9494,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2598,
+      "y": 9489,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 57
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23567,
+      "name": "Monkeybars",
+      "action": "Swing across"
+    }
+  },
+  {
+    "source": {
+      "x": 2599,
+      "y": 9489,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2599,
+      "y": 9494,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 57
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23567,
+      "name": "Monkeybars",
+      "action": "Swing across"
+    }
+  },
+  {
+    "source": {
+      "x": 2599,
+      "y": 9494,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2599,
+      "y": 9489,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 57
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23567,
+      "name": "Monkeybars",
+      "action": "Swing across"
+    }
+  },
+  {
+    "source": {
+      "x": 3289,
+      "y": 2700,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3295,
+      "y": 2700,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 62
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43989,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3295,
+      "y": 2700,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3289,
+      "y": 2700,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 62
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43989,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3295,
+      "y": 2704,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3295,
+      "y": 2708,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 62
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43990,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3295,
+      "y": 2708,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3295,
+      "y": 2704,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 62
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 43990,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2615,
+      "y": 9503,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2616,
+      "y": 9571,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23564,
+      "name": "Pile of rubble",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2616,
+      "y": 9503,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2616,
+      "y": 9571,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23564,
+      "name": "Pile of rubble",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2614,
+      "y": 9504,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2616,
+      "y": 9571,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23564,
+      "name": "Pile of rubble",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2614,
+      "y": 9505,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2616,
+      "y": 9571,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23564,
+      "name": "Pile of rubble",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2615,
+      "y": 9506,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2616,
+      "y": 9571,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23564,
+      "name": "Pile of rubble",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2616,
+      "y": 9506,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2616,
+      "y": 9571,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23564,
+      "name": "Pile of rubble",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 2616,
+      "y": 9571,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2615,
+      "y": 9506,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23563,
+      "name": "Pile of rubble",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 2617,
+      "y": 9571,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2615,
+      "y": 9506,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 23563,
+      "name": "Pile of rubble",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 2899,
+      "y": 9902,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2915,
+      "y": 9894,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 4464,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 9739,
+      "name": "Crevice",
+      "action": "Use"
+    }
+  },
+  {
+    "source": {
+      "x": 2898,
+      "y": 9901,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2915,
+      "y": 9894,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 4464,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 9739,
+      "name": "Crevice",
+      "action": "Use"
+    }
+  },
+  {
+    "source": {
+      "x": 2915,
+      "y": 9895,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2898,
+      "y": 9902,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 4464,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 9740,
+      "name": "Crevice",
+      "action": "Use"
+    }
+  },
+  {
+    "source": {
+      "x": 2914,
+      "y": 9894,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2898,
+      "y": 9902,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 67
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 4464,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 9740,
+      "name": "Crevice",
+      "action": "Use"
+    }
+  },
+  {
+    "source": {
+      "x": 3372,
+      "y": 2959,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3373,
+      "y": 2955,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 71
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53241,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3373,
+      "y": 2955,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3372,
+      "y": 2959,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 71
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53241,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 1581,
+      "y": 3249,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1576,
+      "y": 3254,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 71
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56978,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1576,
+      "y": 3254,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1581,
+      "y": 3249,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 71
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56980,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 3268,
+      "y": 3629,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3268,
+      "y": 3625,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 72
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53237,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3268,
+      "y": 3625,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3268,
+      "y": 3629,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 72
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53237,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3545,
+      "y": 3282,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3547,
+      "y": 3282,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 72
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53256,
+      "name": "Dry stone wall",
+      "action": "Jump-Across"
+    }
+  },
+  {
+    "source": {
+      "x": 3547,
+      "y": 3282,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3545,
+      "y": 3282,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 72
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53256,
+      "name": "Dry stone wall",
+      "action": "Jump-Across"
+    }
+  },
+  {
+    "source": {
+      "x": 3201,
+      "y": 3807,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3201,
+      "y": 3810,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 74
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 14918,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3201,
+      "y": 3810,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3201,
+      "y": 3807,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 74
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 14918,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3334,
+      "y": 10119,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3334,
+      "y": 10121,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 77
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53259,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 3334,
+      "y": 10121,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3334,
+      "y": 10119,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 77
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53259,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 3342,
+      "y": 10149,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3342,
+      "y": 10153,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 77
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53259,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 3342,
+      "y": 10153,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3342,
+      "y": 10149,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 77
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53259,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 3434,
+      "y": 10091,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3434,
+      "y": 10093,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 77
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53259,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 3434,
+      "y": 10093,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3434,
+      "y": 10091,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 77
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53259,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 3435,
+      "y": 10112,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3435,
+      "y": 10115,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 77
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53259,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 3435,
+      "y": 10115,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3435,
+      "y": 10112,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 77
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53259,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 2871,
+      "y": 3008,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2871,
+      "y": 3003,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 79
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53238,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2871,
+      "y": 3003,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2871,
+      "y": 3008,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 79
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53240,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 3418,
+      "y": 3532,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3420,
+      "y": 3534,
+      "plane": 2
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 81
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 57677,
+      "name": "Ivy",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 3420,
+      "y": 3534,
+      "plane": 2
+    },
+    "destination": {
+      "x": 3418,
+      "y": 3532,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 81
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 57678,
+      "name": "Broken window",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 3092,
+      "y": 3878,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3092,
+      "y": 3883,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 14917,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3092,
+      "y": 3883,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3092,
+      "y": 3878,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 14917,
+      "name": "Stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3013,
+      "y": 9551,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3025,
+      "y": 9554,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            2890,
+            9731,
+            11283,
+            11284,
+            22002,
+            22003,
+            21633,
+            21634
+          ],
+          "amount": 1,
+          "location": "EITHER",
+          "reduction": "OR"
+        }
+      ],
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53250,
+      "name": "Tunnel",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 3013,
+      "y": 9550,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3025,
+      "y": 9554,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            2890,
+            9731,
+            11283,
+            11284,
+            22002,
+            22003,
+            21633,
+            21634
+          ],
+          "amount": 1,
+          "location": "EITHER",
+          "reduction": "OR"
+        }
+      ],
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53250,
+      "name": "Tunnel",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 3013,
+      "y": 9549,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3025,
+      "y": 9554,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            2890,
+            9731,
+            11283,
+            11284,
+            22002,
+            22003,
+            21633,
+            21634
+          ],
+          "amount": 1,
+          "location": "EITHER",
+          "reduction": "OR"
+        }
+      ],
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53250,
+      "name": "Tunnel",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 3024,
+      "y": 9555,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3012,
+      "y": 9550,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53251,
+      "name": "Tunnel",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 3024,
+      "y": 9554,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3012,
+      "y": 9550,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53251,
+      "name": "Tunnel",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 3024,
+      "y": 9553,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3012,
+      "y": 9550,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53251,
+      "name": "Tunnel",
+      "action": "Enter"
+    }
+  },
+  {
+    "source": {
+      "x": 3810,
+      "y": 3048,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3811,
+      "y": 3056,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "questRequirements": [
+        {
+          "quest": "CABIN_FEVER",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62410,
+      "name": "Stepping Stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3811,
+      "y": 3056,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3810,
+      "y": 3048,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 82
+        }
+      ],
+      "questRequirements": [
+        {
+          "quest": "CABIN_FEVER",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62411,
+      "name": "Stepping Stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2832,
+      "y": 3247,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2832,
+      "y": 3252,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 84
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53234,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2832,
+      "y": 3252,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2832,
+      "y": 3247,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 84
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53236,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2547,
+      "y": 3749,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2547,
+      "y": 3744,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 85
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53252,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2547,
+      "y": 3744,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2547,
+      "y": 3749,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 85
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53254,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 3565,
+      "y": 3379,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3562,
+      "y": 3379,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 86
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 7255,
+          "value": 138
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 57666,
+      "name": "Rocks",
+      "action": "Jump-over"
+    }
+  },
+  {
+    "source": {
+      "x": 3562,
+      "y": 3379,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3565,
+      "y": 3379,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 86
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 7255,
+          "value": 138
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 29044,
+      "name": "Rocks",
+      "action": "Jump-over"
+    }
+  },
+  {
+    "source": {
+      "x": 2673,
+      "y": 9583,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2670,
+      "y": 9582,
+      "plane": 2
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 87
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 26880,
+      "name": "Vine",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2670,
+      "y": 9583,
+      "plane": 2
+    },
+    "destination": {
+      "x": 2673,
+      "y": 9583,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 87
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 26882,
+      "name": "Vine",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2770,
+      "y": 9340,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2764,
+      "y": 9339,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 96
+        }
+      ],
+      "questRequirements": [
+        {
+          "quest": "LEGENDS_QUEST",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53242,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 2764,
+      "y": 9339,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2770,
+      "y": 9340,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 96
+        }
+      ],
+      "questRequirements": [
+        {
+          "quest": "LEGENDS_QUEST",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53242,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 2378,
+      "y": 4714,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2382,
+      "y": 4714,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 91
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 11799,
+          "value": 1
+        }
+      ],
+      "questRequirements": [
+        {
+          "quest": "LEGENDS_QUEST",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 40960,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2382,
+      "y": 4714,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2378,
+      "y": 4714,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 91
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 11799,
+          "value": 1
+        }
+      ],
+      "questRequirements": [
+        {
+          "quest": "LEGENDS_QUEST",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 40962,
+      "name": "Rope",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2584,
+      "y": 2279,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2584,
+      "y": 2286,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 58
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62260,
+      "name": "Basalt stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2584,
+      "y": 2286,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2584,
+      "y": 2279,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 58
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62260,
+      "name": "Basalt stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2559,
+      "y": 7819,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2553,
+      "y": 7823,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 61
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 15464,
+          "value": 178
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 60921,
+      "name": "Rockslide",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2580,
+      "y": 7767,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2573,
+      "y": 7767,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 61
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 60925,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2565,
+      "y": 2217,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2565,
+      "y": 2221,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 62
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62262,
+      "name": "Slippery basalt stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2565,
+      "y": 2221,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2565,
+      "y": 2217,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 62
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62262,
+      "name": "Slippery basalt stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2656,
+      "y": 7816,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2658,
+      "y": 7816,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 64
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 40787,
+      "name": "Bush",
+      "action": "Crawl-through"
+    }
+  },
+  {
+    "source": {
+      "x": 2658,
+      "y": 7816,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2656,
+      "y": 7816,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 64
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 40787,
+      "name": "Bush",
+      "action": "Crawl-through"
+    }
+  },
+  {
+    "source": {
+      "x": 2666,
+      "y": 7837,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2668,
+      "y": 7837,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 64
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 40787,
+      "name": "Bush",
+      "action": "Crawl-through"
+    }
+  },
+  {
+    "source": {
+      "x": 2668,
+      "y": 7837,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2666,
+      "y": 7837,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 64
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 40787,
+      "name": "Bush",
+      "action": "Crawl-through"
+    }
+  },
+  {
+    "source": {
+      "x": 2614,
+      "y": 2246,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2614,
+      "y": 2250,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 72
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62261,
+      "name": "Extra slippery basalt stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2614,
+      "y": 2250,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2614,
+      "y": 2246,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 72
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62261,
+      "name": "Extra slippery basalt stepping stone",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 2571,
+      "y": 7803,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2571,
+      "y": 7790,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 73
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 15464,
+          "value": 178
+        },
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 15445,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 61116,
+      "name": "Pillar",
+      "action": "Jump-to"
+    }
+  },
+  {
+    "source": {
+      "x": 2571,
+      "y": 7790,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2571,
+      "y": 7803,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 73
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 15464,
+          "value": 178
+        },
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 15445,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 61116,
+      "name": "Pillar",
+      "action": "Jump-to"
+    }
+  },
+  {
+    "source": {
+      "x": 2553,
+      "y": 7823,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2559,
+      "y": 7819,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 78
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 60920,
+      "name": "Rockslide",
+      "action": "Descend"
+    }
+  },
+  {
+    "source": {
+      "x": 2573,
+      "y": 7767,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2580,
+      "y": 7767,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 78
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 60924,
+      "name": "Rocks",
+      "action": "Descend"
+    }
+  },
+  {
+    "source": {
+      "x": 2902,
+      "y": 10454,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2902,
+      "y": 10456,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 83
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 60120,
+      "name": "Uneven stone ledges",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 2902,
+      "y": 10456,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2902,
+      "y": 10454,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 83
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 60119,
+      "name": "Uneven stone ledges",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1852,
+      "y": 4406,
+      "plane": 3
+    },
+    "destination": {
+      "x": 1862,
+      "y": 4406,
+      "plane": 1
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 81
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 53258,
+      "name": "Crevice",
+      "action": "Squeeze-Through"
+    }
+  },
+  {
+    "source": {
+      "x": 3066,
+      "y": 10149,
+      "plane": 3
+    },
+    "destination": {
+      "x": 3066,
+      "y": 10147,
+      "plane": 3
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 60
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 26768,
+      "name": "Jutting wall",
+      "action": "Pass"
+    }
+  },
+  {
+    "source": {
+      "x": 3066,
+      "y": 10147,
+      "plane": 3
+    },
+    "destination": {
+      "x": 3066,
+      "y": 10149,
+      "plane": 3
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 60
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 26768,
+      "name": "Jutting wall",
+      "action": "Pass"
     }
   }
 ]
