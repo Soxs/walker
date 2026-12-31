@@ -119947,54 +119947,8 @@
   },
   {
     "source": {
-      "x": 13974,
-      "y": 1051,
-      "plane": 0
-    },
-    "destination": {
-      "x": 13976,
-      "y": 1051,
-      "plane": 0
-    },
-    "requirements": {
-      "miscRequirements": {
-        "member": false
-      }
-    },
-    "type": "OBJECT",
-    "data": {
-      "id": 31698,
-      "name": "Rocks",
-      "action": "Climb"
-    }
-  },
-  {
-    "source": {
-      "x": 13976,
-      "y": 1051,
-      "plane": 0
-    },
-    "destination": {
-      "x": 13974,
-      "y": 1051,
-      "plane": 0
-    },
-    "requirements": {
-      "miscRequirements": {
-        "member": false
-      }
-    },
-    "type": "OBJECT",
-    "data": {
-      "id": 31698,
-      "name": "Rocks",
-      "action": "Climb"
-    }
-  },
-  {
-    "source": {
-      "x": 13966,
-      "y": 1042,
+      "x": 1677,
+      "y": 9747,
       "plane": 0
     },
     "destination": {
@@ -120021,8 +119975,8 @@
       "plane": 0
     },
     "destination": {
-      "x": 6669,
-      "y": 1427,
+      "x": 1677,
+      "y": 9747,
       "plane": 0
     },
     "requirements": {
@@ -138058,6 +138012,29 @@
   },
   {
     "source": {
+      "x": 1688,
+      "y": 9755,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1686,
+      "y": 9755,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31698,
+      "name": "Rock",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
       "x": 2561,
       "y": 3108,
       "plane": 0
@@ -138245,7 +138222,23 @@
       ],
       "miscRequirements": {
         "member": true
-      }
+      },
+      "itemRequirements": [
+        {
+          "ids": [
+            1540,
+            11283,
+            11284,
+            22002,
+            22003,
+            21633,
+            21634
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        }
+      ]
     },
     "type": "OBJECT",
     "data": {
@@ -138274,7 +138267,23 @@
       ],
       "miscRequirements": {
         "member": true
-      }
+      },
+      "itemRequirements": [
+        {
+          "ids": [
+            1540,
+            11283,
+            11284,
+            22002,
+            22003,
+            21633,
+            21634
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        }
+      ]
     },
     "type": "OBJECT",
     "data": {
@@ -139245,7 +139254,23 @@
       ],
       "miscRequirements": {
         "member": true
-      }
+      },
+      "itemRequirements": [
+        {
+          "ids": [
+            1540,
+            11283,
+            11284,
+            22002,
+            22003,
+            21633,
+            21634
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        }
+      ]
     },
     "type": "OBJECT",
     "data": {
@@ -139274,7 +139299,23 @@
       ],
       "miscRequirements": {
         "member": true
-      }
+      },
+      "itemRequirements": [
+        {
+          "ids": [
+            1540,
+            11283,
+            11284,
+            22002,
+            22003,
+            21633,
+            21634
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        }
+      ]
     },
     "type": "OBJECT",
     "data": {
@@ -140147,7 +140188,23 @@
       ],
       "miscRequirements": {
         "member": true
-      }
+      },
+      "itemRequirements": [
+        {
+          "ids": [
+            1540,
+            11283,
+            11284,
+            22002,
+            22003,
+            21633,
+            21634
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        }
+      ]
     },
     "type": "OBJECT",
     "data": {
@@ -140437,7 +140494,15 @@
       ],
       "miscRequirements": {
         "member": true
-      }
+      },
+      "questRequirements": [
+        {
+          "quest": "SHILO_VILLAGE",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ]
     },
     "type": "OBJECT",
     "data": {
@@ -140466,7 +140531,15 @@
       ],
       "miscRequirements": {
         "member": true
-      }
+      },
+      "questRequirements": [
+        {
+          "quest": "SHILO_VILLAGE",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ]
     },
     "type": "OBJECT",
     "data": {
@@ -142265,6 +142338,68 @@
       "id": 5278,
       "name": "Elder Guard",
       "action": "Talk-to"
+    }
+  },
+  {
+    "source": {
+      "x": 2601,
+      "y": 9481,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2601,
+      "y": 9482,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "THIEVING",
+          "level": 82
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            1523
+          ],
+          "amount": 1,
+          "location": "INVENTORY",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 11728,
+      "name": "Door",
+      "action": "Pick-lock"
+    }
+  },
+  {
+    "source": {
+      "x": 2601,
+      "y": 9482,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2601,
+      "y": 9481,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 11728,
+      "name": "Door",
+      "action": "Open"
     }
   }
 ]
