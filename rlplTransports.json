@@ -143887,5 +143887,91 @@
       "name": "Staircase",
       "action": "Climb-up"
     }
+  },
+  {
+    "source": {
+      "x": 3503,
+      "y": 3559,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3503,
+      "y": 3562,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 69
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 4441,
+          "value": 2
+        },
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 5023,
+          "value": 2
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 57718,
+      "name": "Bridge",
+      "action": "Cross"
+    }
+  },
+  {
+    "source": {
+      "x": 3503,
+      "y": 3562,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3503,
+      "y": 3559,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 69
+        }
+      ],
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 4441,
+          "value": 2
+        },
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 5023,
+          "value": 2
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 57715,
+      "name": "Bridge",
+      "action": "Cross"
+    }
   }
 ]
