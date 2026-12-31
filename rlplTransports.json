@@ -96395,11 +96395,12 @@
       "itemRequirements": [
         {
           "ids": [
-            2887
+            2887,
+            4446
           ],
           "amount": 1,
           "location": "INVENTORY",
-          "reduction": "AND"
+          "reduction": "OR"
         }
       ],
       "miscRequirements": {
@@ -96427,11 +96428,12 @@
       "itemRequirements": [
         {
           "ids": [
-            2887
+            2887,
+            4446
           ],
           "amount": 1,
           "location": "INVENTORY",
-          "reduction": "AND"
+          "reduction": "OR"
         }
       ],
       "miscRequirements": {
@@ -98303,7 +98305,7 @@
             6070
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EQUIPMENT",
           "reduction": "AND"
         }
       ],
@@ -98340,7 +98342,7 @@
             6070
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EQUIPMENT",
           "reduction": "AND"
         }
       ],
@@ -129281,7 +129283,8 @@
     "source": {
       "x": 3045,
       "y": 3956,
-      "plane": 0 },
+      "plane": 0
+    },
     "destination": {
       "x": 3044,
       "y": 3956,
@@ -129293,10 +129296,18 @@
       },
       "itemRequirements": [
         {
-          "ids": [1523],
+          "ids": [
+            1523
+          ],
           "amount": 1,
           "location": "INVENTORY",
           "reduction": "AND"
+        }
+      ],
+      "skillRequirements": [
+        {
+          "skill": "THIEVING",
+          "level": 39
         }
       ]
     },
@@ -141854,6 +141865,146 @@
       "id": 26768,
       "name": "Jutting wall",
       "action": "Pass"
+    }
+  },
+  {
+    "source": {
+      "x": 2551,
+      "y": 3320,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2551,
+      "y": 3321,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            430
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      },
+      "questRequirements": [
+        {
+          "quest": "BIOHAZARD",
+          "states": [
+            "IN_PROGRESS"
+          ]
+        }
+      ]
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 2036,
+      "action": "Open"
+    }
+  },
+  {
+    "source": {
+      "x": 2551,
+      "y": 3320,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2551,
+      "y": 3321,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": false
+      },
+      "questRequirements": [
+        {
+          "quest": "SONG_OF_THE_ELVES",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ]
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 2036,
+      "action": "Open"
+    }
+  },
+  {
+    "source": {
+      "x": 2551,
+      "y": 3321,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2551,
+      "y": 3320,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            430
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      },
+      "questRequirements": [
+        {
+          "quest": "BIOHAZARD",
+          "states": [
+            "IN_PROGRESS"
+          ]
+        }
+      ]
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 2036,
+      "action": "Open"
+    }
+  },
+  {
+    "source": {
+      "x": 2551,
+      "y": 3321,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2551,
+      "y": 3320,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": false
+      },
+      "questRequirements": [
+        {
+          "quest": "SONG_OF_THE_ELVES",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ]
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 2036,
+      "action": "Open"
     }
   }
 ]
