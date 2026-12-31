@@ -44739,6 +44739,7 @@
     "type": "OBJECT",
     "data": {
       "id": 16114,
+      "closedObjectId": 16113,
       "action": "Climb-down"
     }
   },
@@ -44761,6 +44762,7 @@
     "type": "OBJECT",
     "data": {
       "id": 16114,
+      "closedObjectId": 16113,
       "action": "Climb-down"
     }
   },
@@ -44783,6 +44785,7 @@
     "type": "OBJECT",
     "data": {
       "id": 16114,
+      "closedObjectId": 16113,
       "action": "Climb-down"
     }
   },
@@ -44805,6 +44808,7 @@
     "type": "OBJECT",
     "data": {
       "id": 16114,
+      "closedObjectId": 16113,
       "action": "Climb-down"
     }
   },
@@ -135531,7 +135535,7 @@
     },
     "type": "OBJECT",
     "data": {
-      "id": 28373,
+      "id": 28374,
       "action": "Jump-down"
     }
   },
@@ -135559,7 +135563,7 @@
     },
     "type": "OBJECT",
     "data": {
-      "id": 28373,
+      "id": 28374,
       "action": "Jump-down"
     }
   },
@@ -136891,5 +136895,465 @@
       "action": "Swim-to"
     },
     "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 1617,
+      "y": 3794,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1610,
+      "y": 3794,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27853,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1610,
+      "y": 3794,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1617,
+      "y": 3794,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27855,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1617,
+      "y": 3796,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1610,
+      "y": 3796,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27854,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1610,
+      "y": 3796,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1617,
+      "y": 3796,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27856,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1617,
+      "y": 3825,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1610,
+      "y": 3825,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27853,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1610,
+      "y": 3825,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1617,
+      "y": 3825,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27855,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1617,
+      "y": 3827,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1610,
+      "y": 3827,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27854,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1610,
+      "y": 3827,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1617,
+      "y": 3827,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27856,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1643,
+      "y": 3818,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1643,
+      "y": 3825,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27853,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1643,
+      "y": 3825,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1643,
+      "y": 3818,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27855,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1645,
+      "y": 3818,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1645,
+      "y": 3825,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27854,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1645,
+      "y": 3825,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1645,
+      "y": 3818,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27856,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1615,
+      "y": 3818,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1608,
+      "y": 3818,
+      "plane": 2
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27851,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1608,
+      "y": 3818,
+      "plane": 2
+    },
+    "destination": {
+      "x": 1615,
+      "y": 3818,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27852,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1621,
+      "y": 3791,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1621,
+      "y": 3798,
+      "plane": 2
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27851,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1621,
+      "y": 3798,
+      "plane": 2
+    },
+    "destination": {
+      "x": 1621,
+      "y": 3791,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27852,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1638,
+      "y": 3810,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1638,
+      "y": 3803,
+      "plane": 2
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27851,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1638,
+      "y": 3803,
+      "plane": 2
+    },
+    "destination": {
+      "x": 1638,
+      "y": 3810,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27852,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1643,
+      "y": 3828,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1650,
+      "y": 3828,
+      "plane": 2
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27851,
+      "name": "Stairs",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1650,
+      "y": 3828,
+      "plane": 2
+    },
+    "destination": {
+      "x": 1643,
+      "y": 3828,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 27852,
+      "name": "Stairs",
+      "action": "Climb"
+    }
   }
 ]
