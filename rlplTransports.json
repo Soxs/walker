@@ -110187,21 +110187,42 @@
       "plane": 0
     },
     "requirements": {
-      "questRequirements": [
-        {
-          "quest": "DEATH_TO_THE_DORGESHUUN",
-          "states": [
-            "FINISHED"
-          ]
-        }
-      ],
       "itemRequirements": [
         {
           "ids": [
-            594, 33, 32, 4534, 4531, 4524, 4539, 9804, 9805, 13280,
-            13342, 26826, 26828, 26830, 26832, 26834, 26836, 26838,
-            26840, 26842, 26844, 26846, 26848, 4702, 4550, 9065, 5013,
-            13137, 13138, 13139, 13140, 29777, 20720
+            594,
+            33,
+            32,
+            4534,
+            4531,
+            4524,
+            4539,
+            9804,
+            9805,
+            13280,
+            13342,
+            26826,
+            26828,
+            26830,
+            26832,
+            26834,
+            26836,
+            26838,
+            26840,
+            26842,
+            26844,
+            26846,
+            26848,
+            4702,
+            4550,
+            9065,
+            5013,
+            13137,
+            13138,
+            13139,
+            13140,
+            29777,
+            20720
           ],
           "amount": 1,
           "location": "INVENTORY",
@@ -110210,7 +110231,15 @@
       ],
       "miscRequirements": {
         "member": true
-      }
+      },
+      "varRequirements": [
+        {
+          "comparison": "GREATER_THAN",
+          "type": "VARBIT",
+          "var": 532,
+          "value": 11
+        }
+      ]
     },
     "type": "NPC",
     "data": {
@@ -110232,10 +110261,10 @@
     "requirements": {
       "varRequirements": [
         {
-          "comparison": "LESS_THAN",
+          "comparison": "GREATER_THAN",
           "type": "VARBIT",
-          "var": 658,
-          "value": 13
+          "var": 532,
+          "value": 11
         }
       ],
       "miscRequirements": {
@@ -110293,7 +110322,15 @@
     "requirements": {
       "miscRequirements": {
         "member": true
-      }
+      },
+      "questRequirements": [
+        {
+          "quest": "MONKEY_MADNESS_II",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ]
     },
     "type": "NPC",
     "data": {
@@ -110316,7 +110353,15 @@
     "requirements": {
       "miscRequirements": {
         "member": true
-      }
+      },
+      "questRequirements": [
+        {
+          "quest": "MONKEY_MADNESS_II",
+          "states": [
+            "FINISHED"
+          ]
+        }
+      ]
     },
     "type": "NPC",
     "data": {
@@ -142122,6 +142167,104 @@
       "name": "Entrance",
       "id": 5170,
       "action": "Open"
+    }
+  },
+  {
+    "source": {
+      "x": 2800,
+      "y": 2758,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2802,
+      "y": 2759,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      },
+      "itemRequirements": [
+        {
+          "ids": [
+            4024,
+            4025,
+            4026,
+            4027,
+            4028,
+            4029,
+            4030,
+            4031,
+            19525
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            4021
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ]
+    },
+    "type": "NPC",
+    "data": {
+      "id": 5278,
+      "name": "Elder Guard",
+      "action": "Talk-to"
+    }
+  },
+  {
+    "source": {
+      "x": 2801,
+      "y": 2756,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2802,
+      "y": 2759,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      },
+      "itemRequirements": [
+        {
+          "ids": [
+            4024,
+            4025,
+            4026,
+            4027,
+            4028,
+            4029,
+            4030,
+            4031,
+            19525
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            4021
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ]
+    },
+    "type": "NPC",
+    "data": {
+      "id": 5278,
+      "name": "Elder Guard",
+      "action": "Talk-to"
     }
   }
 ]
