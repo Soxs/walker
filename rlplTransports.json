@@ -138751,9 +138751,9 @@
       "varRequirements": [
         {
           "comparison": "EQUAL",
-          "type": "VARP",
-          "var": 176,
-          "value": 10
+          "type": "VARBIT",
+          "var": 6076,
+          "value": 1
         }
       ],
       "miscRequirements": {
@@ -144501,5 +144501,93 @@
       "action": "Enter"
     },
     "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 2481,
+      "y": 2875,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2481,
+      "y": 2876,
+      "plane": 0
+    },
+    "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 6076,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "WALK"
+  },
+  {
+    "source": {
+      "x": 2481,
+      "y": 2876,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2481,
+      "y": 2875,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "WALK"
+  },
+  {
+    "source": {
+      "x": 2482,
+      "y": 2875,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2482,
+      "y": 2876,
+      "plane": 0
+    },
+    "requirements": {
+      "varRequirements": [
+        {
+          "comparison": "EQUAL",
+          "type": "VARBIT",
+          "var": 6076,
+          "value": 1
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "WALK"
+  },
+  {
+    "source": {
+      "x": 2482,
+      "y": 2876,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2482,
+      "y": 2875,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "WALK"
   }
 ]
