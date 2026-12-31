@@ -2648,9 +2648,31 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 8
+        },
+        {
+          "skill": "RANGED",
+          "level": 37
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 19
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
             9174,
             9176,
             9177,
@@ -2658,44 +2680,39 @@
             9181,
             9183,
             9185,
-            8880
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EQUIPMENT",
           "reduction": "OR"
         },
         {
           "ids": [
-            9418
+            9419
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EQUIPMENT",
           "reduction": "AND"
         }
       ],
-      "skillRequirements": [
-        {
-          "skill": "AGILITY",
-          "level": 8
-        },
-        {
-          "skill": "STRENGTH",
-          "level": 17
-        },
-        {
-          "skill": "RANGED",
-          "level": 37
-        }
-      ],
       "miscRequirements": {
-        "member": false
+        "member": true
       }
     },
     "type": "OBJECT",
     "data": {
       "id": 17068,
       "action": "Grapple"
-    }
+    },
+    "maxAttemptDistance": 1
   },
   {
     "source": {
@@ -2709,9 +2726,31 @@
       "plane": 0
     },
     "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 8
+        },
+        {
+          "skill": "RANGED",
+          "level": 37
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 19
+        }
+      ],
       "itemRequirements": [
         {
           "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
             9174,
             9176,
             9177,
@@ -2719,44 +2758,39 @@
             9181,
             9183,
             9185,
-            8880
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EQUIPMENT",
           "reduction": "OR"
         },
         {
           "ids": [
-            9418
+            9419
           ],
           "amount": 1,
-          "location": "INVENTORY",
+          "location": "EQUIPMENT",
           "reduction": "AND"
         }
       ],
-      "skillRequirements": [
-        {
-          "skill": "AGILITY",
-          "level": 8
-        },
-        {
-          "skill": "STRENGTH",
-          "level": 17
-        },
-        {
-          "skill": "RANGED",
-          "level": 37
-        }
-      ],
       "miscRequirements": {
-        "member": false
+        "member": true
       }
     },
     "type": "OBJECT",
     "data": {
       "id": 17068,
       "action": "Grapple"
-    }
+    },
+    "maxAttemptDistance": 1
   },
   {
     "source": {
@@ -136777,8 +136811,9 @@
     },
     "type": "OBJECT",
     "data": {
-      "id": 17049,
-      "action": "Grapple"
+      "id": 62418,
+      "name": "Rough wall",
+      "action": "Climb"
     },
     "maxAttemptDistance": 1
   },
@@ -136797,7 +136832,7 @@
       "skillRequirements": [
         {
           "skill": "AGILITY",
-          "level": 52
+          "level": 4
         }
       ],
       "miscRequirements": {
@@ -136835,8 +136870,9 @@
     },
     "type": "OBJECT",
     "data": {
-      "id": 17050,
-      "action": "Grapple"
+      "id": 62419,
+      "name": "Rough wall",
+      "action": "Climb"
     },
     "maxAttemptDistance": 1
   },
@@ -136855,7 +136891,7 @@
       "skillRequirements": [
         {
           "skill": "AGILITY",
-          "level": 52
+          "level": 4
         }
       ],
       "miscRequirements": {
@@ -136884,7 +136920,56 @@
       "skillRequirements": [
         {
           "skill": "AGILITY",
-          "level": 72
+          "level": 36
+        },
+        {
+          "skill": "RANGED",
+          "level": 39
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 22
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
+            9174,
+            9176,
+            9177,
+            9179,
+            9181,
+            9183,
+            9185,
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            9419
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
         }
       ],
       "miscRequirements": {
@@ -142891,5 +142976,588 @@
       "name": "Rock",
       "action": "Climb"
     }
+  },
+  {
+    "source": {
+      "x": 3033,
+      "y": 3390,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3033,
+      "y": 3389,
+      "plane": 1
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 11
+        },
+        {
+          "skill": "RANGED",
+          "level": 19
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 37
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
+            9174,
+            9176,
+            9177,
+            9179,
+            9181,
+            9183,
+            9185,
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            9419
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 17049,
+      "name": "Rough wall",
+      "action": "Grapple"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 3032,
+      "y": 3388,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3032,
+      "y": 3389,
+      "plane": 1
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 11
+        },
+        {
+          "skill": "RANGED",
+          "level": 19
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 37
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
+            9174,
+            9176,
+            9177,
+            9179,
+            9181,
+            9183,
+            9185,
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            9419
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 17050,
+      "name": "Rough wall",
+      "action": "Grapple"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 2556,
+      "y": 3072,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2556,
+      "y": 3073,
+      "plane": 1
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 39
+        },
+        {
+          "skill": "RANGED",
+          "level": 21
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 38
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
+            9174,
+            9176,
+            9177,
+            9179,
+            9181,
+            9183,
+            9185,
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            9419
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 17047,
+      "name": "Rough wall",
+      "action": "Grapple"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 2556,
+      "y": 3075,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2556,
+      "y": 3074,
+      "plane": 1
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 39
+        },
+        {
+          "skill": "RANGED",
+          "level": 21
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 38
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
+            9174,
+            9176,
+            9177,
+            9179,
+            9181,
+            9183,
+            9185,
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            9419
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 17047,
+      "name": "Rough wall",
+      "action": "Grapple"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 2866,
+      "y": 3428,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2869,
+      "y": 3428,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 32
+        },
+        {
+          "skill": "RANGED",
+          "level": 35
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 35
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
+            9174,
+            9176,
+            9177,
+            9179,
+            9181,
+            9183,
+            9185,
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            9419
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 17042,
+      "name": "Rocks",
+      "action": "Grapple"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 2874,
+      "y": 3127,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2874,
+      "y": 3142,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 53
+        },
+        {
+          "skill": "RANGED",
+          "level": 42
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 21
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
+            9174,
+            9176,
+            9177,
+            9179,
+            9181,
+            9183,
+            9185,
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            9419
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 17074,
+      "name": "Strong Tree",
+      "action": "Grapple"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 2874,
+      "y": 3142,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2874,
+      "y": 3127,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 53
+        },
+        {
+          "skill": "RANGED",
+          "level": 42
+        },
+        {
+          "skill": "STRENGTH",
+          "level": 21
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            767,
+            837,
+            4734,
+            4934,
+            4935,
+            4936,
+            4937,
+            8880,
+            9174,
+            9176,
+            9177,
+            9179,
+            9181,
+            9183,
+            9185,
+            10156,
+            11785,
+            21012,
+            21902,
+            25916,
+            25918,
+            26374,
+            26486,
+            28869
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "OR"
+        },
+        {
+          "ids": [
+            9419
+          ],
+          "amount": 1,
+          "location": "EQUIPMENT",
+          "reduction": "AND"
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 17074,
+      "name": "Strong Tree",
+      "action": "Grapple"
+    },
+    "maxAttemptDistance": 1
+  },
+  {
+    "source": {
+      "x": 2842,
+      "y": 3426,
+      "plane": 0
+    },
+    "destination": {
+      "x": 2841,
+      "y": 3433,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 72
+        }
+      ],
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 62421,
+      "name": "Shore",
+      "action": "Swim-to"
+    },
+    "maxAttemptDistance": 1
   }
 ]
