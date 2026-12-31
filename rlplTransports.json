@@ -143795,5 +143795,97 @@
       "name": "Passageway",
       "action": "Exit"
     }
+  },
+  {
+    "source": {
+      "x": 1336,
+      "y": 9359,
+      "plane": 2
+    },
+    "destination": {
+      "x": 1336,
+      "y": 9363,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56663,
+      "name": "Staircase",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 1336,
+      "y": 9363,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1336,
+      "y": 9359,
+      "plane": 2
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56664,
+      "name": "Staircase",
+      "action": "Climb-up"
+    }
+  },
+  {
+    "source": {
+      "x": 1334,
+      "y": 9367,
+      "plane": 1
+    },
+    "destination": {
+      "x": 1330,
+      "y": 9367,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56663,
+      "name": "Staircase",
+      "action": "Climb-down"
+    }
+  },
+  {
+    "source": {
+      "x": 1330,
+      "y": 9367,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1334,
+      "y": 9367,
+      "plane": 1
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 56664,
+      "name": "Staircase",
+      "action": "Climb-up"
+    }
   }
 ]
