@@ -120071,6 +120071,64 @@
   },
   {
     "source": {
+      "x": 1689,
+      "y": 9801,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1687,
+      "y": 9801,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 18
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31697,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
+      "x": 1687,
+      "y": 9801,
+      "plane": 0
+    },
+    "destination": {
+      "x": 1689,
+      "y": 9801,
+      "plane": 0
+    },
+    "requirements": {
+      "skillRequirements": [
+        {
+          "skill": "AGILITY",
+          "level": 18
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 31697,
+      "name": "Rocks",
+      "action": "Climb"
+    }
+  },
+  {
+    "source": {
       "x": 1677,
       "y": 9747,
       "plane": 0
