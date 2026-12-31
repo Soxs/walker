@@ -119334,11 +119334,46 @@
       "itemRequirements": [
         {
           "ids": [
-            1839
+            1839,
+            4446
           ],
           "amount": 1,
           "location": "INVENTORY",
-          "reduction": "AND"
+          "reduction": "OR"
+        }
+      ],
+      "miscRequirements": {
+        "member": false
+      }
+    },
+    "type": "OBJECT",
+    "data": {
+      "id": 2673,
+      "name": "Gate",
+      "action": "Open"
+    }
+  },
+  {
+    "source": {
+      "x": 3274,
+      "y": 3028,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3273,
+      "y": 3029,
+      "plane": 0
+    },
+    "requirements": {
+      "itemRequirements": [
+        {
+          "ids": [
+            1839,
+            4446
+          ],
+          "amount": 1,
+          "location": "INVENTORY",
+          "reduction": "OR"
         }
       ],
       "miscRequirements": {
@@ -142004,6 +142039,88 @@
     "type": "OBJECT",
     "data": {
       "id": 2036,
+      "action": "Open"
+    }
+  },
+  {
+    "source": {
+      "x": 3511,
+      "y": 9957,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3510,
+      "y": 9957,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      },
+      "questRequirements": [
+        {
+          "quest": "CREATURE_OF_FENKENSTRAIN",
+          "states": [
+            "IN_PROGRESS"
+          ]
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            4184
+          ],
+          "amount": 1,
+          "location": "INVENTORY",
+          "reduction": "AND"
+        }
+      ]
+    },
+    "type": "OBJECT",
+    "data": {
+      "name": "Entrance",
+      "id": 5170,
+      "action": "Open"
+    }
+  },
+  {
+    "source": {
+      "x": 3510,
+      "y": 9957,
+      "plane": 0
+    },
+    "destination": {
+      "x": 3511,
+      "y": 9957,
+      "plane": 0
+    },
+    "requirements": {
+      "miscRequirements": {
+        "member": true
+      },
+      "questRequirements": [
+        {
+          "quest": "CREATURE_OF_FENKENSTRAIN",
+          "states": [
+            "IN_PROGRESS"
+          ]
+        }
+      ],
+      "itemRequirements": [
+        {
+          "ids": [
+            4184
+          ],
+          "amount": 1,
+          "location": "INVENTORY",
+          "reduction": "AND"
+        }
+      ]
+    },
+    "type": "OBJECT",
+    "data": {
+      "name": "Entrance",
+      "id": 5170,
       "action": "Open"
     }
   }
