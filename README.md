@@ -123,3 +123,7 @@ Edit the rlplTransports.json file that's in the `.ThePlugRLPL` folder and reload
 When commiting make sure to update the "transports_version" in the walker_info.json file to force the client to download the newer version.
 
 ## **Ensure you add both directions!**
+
+### Credits
+
+Positions of some Agility shortcuts come from the RuneLite Shortest Path plugin (https://github.com/Skretzo/shortest-path), BSD 2-Clause License.
